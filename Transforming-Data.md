@@ -91,7 +91,7 @@ The value must fit the column: a number column refuses `many`. The one-click fun
 | **Value Counts** | How often each value occurs. |
 | **Describe All Columns** | Minimum, maximum, mean, standard deviation, quartiles and empty values of every column. |
 | **Join with Another Tab…** | Match rows with another open tab on a key column (one on each side): inner, left, right or full outer join. |
-| **Append Other Tabs…** | Add the rows of other open tabs below this one (columns matched by position). Choose **UNION** to drop duplicate rows. |
+| **Append Other Tabs…** | Add the rows of other open tabs below this one. Columns are matched by name, so their order doesn't matter, and a column only one tab has is empty in the other's rows. Choose **UNION** to drop duplicate rows. |
 
 ![The Group By dialog](images/group-by-dialog.png)
 
