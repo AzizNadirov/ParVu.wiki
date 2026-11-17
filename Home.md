@@ -6,6 +6,7 @@
 
 ## What you can do
 
+- **Open Excel workbooks with several sheets**, switch between them or open them side by side, and rename, hide, reorder or delete sheets.
 - **Open big files fast.** Parquet, CSV and JSON are read in place by [DuckDB](https://duckdb.org); only the page you look at is loaded.
 - **Query with SQL**, or add columns with ParVu's [expression language](Querying-with-SQL-and-Expressions).
 - **Filter, group, pivot, join** and more from menus, as steps you can undo.

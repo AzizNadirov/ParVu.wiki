@@ -20,6 +20,10 @@ The installer isn't code-signed yet. Click **More info → Run anyway**.
 
 See [Column Types](Column-Types).
 
+## Saving an Excel file removed its formatting
+
+ParVu saves the **values** of every sheet; cell formatting, Excel formulas and charts are not kept. To keep the original as it was, use **Save As a Copy…** when ParVu asks, or **File → Save As** to a new file.
+
 ## I can't edit a cell
 
 Cells are editable only while no transform is applied: the status bar says **Read-only** otherwise. Undo the steps or click **Reset Query**. Formula columns can't be typed into; edit their formula.

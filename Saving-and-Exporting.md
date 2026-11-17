@@ -6,6 +6,14 @@ Nothing you do in ParVu changes the file on disk until you save. A dot on the ta
 
 **File → Save** (`Ctrl+S`) writes the table as you see it back into the **same file**, in its own format: cell edits, applied steps, and the values of formula columns.
 
+### Excel workbooks
+
+Saving a workbook writes **every sheet**: the one the tab shows, as you see it, and all the others with their stored values. Sheet names, order and hidden sheets are kept, along with your sheet changes (renamed, hidden, duplicated, moved or deleted sheets; see [Opening Files](Opening-Files#excel-workbooks-with-several-sheets)).
+
+ParVu writes **values only**. Cell formatting, Excel formulas, charts and pivot tables in the workbook are not kept. The first time you save over a workbook, ParVu says so and offers **Save As a Copy…**, which leaves the original untouched.
+
+Old `.xls` files can be read but not written. Use **Save As** and choose `.xlsx`.
+
 ## Save As
 
 **File → Save As** (`Ctrl+Shift+S`) writes a **new file**. Pick the format with the file extension: Parquet, CSV, JSON or Excel.
