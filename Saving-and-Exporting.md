@@ -18,6 +18,8 @@ Old `.xls` files can be read but not written. Use **Save As** and choose `.xlsx`
 
 **File → Save As** (`Ctrl+Shift+S`) writes a **new file**. Pick the format with the file extension: Parquet, CSV, JSON or Excel.
 
+A tab made by a table operation (Group By, Pivot, Join…) isn't a file yet, so `Ctrl+S` opens Save As for it. After saving, it's an ordinary file tab.
+
 ## Export
 
 **File → Export Results…** (`Ctrl+E`) writes the current result with options:

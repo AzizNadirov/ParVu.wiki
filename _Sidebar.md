@@ -10,6 +10,7 @@
 - [Transforming Data](Transforming-Data)
 - [Column Types](Column-Types)
 - [Formulas](Formulas)
+- [Excel Functions](Excel-Functions)
 - [Editing and Filling Cells](Editing-and-Filling-Cells)
 - [Saving and Exporting](Saving-and-Exporting)
 

@@ -39,6 +39,10 @@ On a big file these run **beside the table, not in front of it**:
 - **Settings → General → Query memory limit** (1024 MB by default) caps DuckDB's working memory. Bigger sorts, joins and groupings use temporary files on disk above it (in `~/.cache/duckdb`), instead of more memory. Lower it on a machine with little RAM.
 - Statistics on tables over 2 million rows **estimate** the distinct count (shown with ≈), so they need no more memory than a small table.
 - **Copy Values as Tuple** takes at most 100,000 values.
+- **Whole-table calculations** (statistics, formula totals, Group By without columns, filling with the mean, median or most frequent value) are computed in a way DuckDB can spill to disk.
+- **ParVu uses fewer threads on a small memory limit** (one per 256 MB): each thread reading a wide Parquet file needs its own buffers.
+- **A memory guard** watches ParVu's own memory. If it passes twice the query memory limit plus 1 GB (at most 65% of the computer's memory) and keeps growing, the running queries stop with *This operation needed more memory than allowed*, instead of slowing down or freezing the whole computer. On Linux, if memory runs out anyway, the system stops ParVu before other programs.
+- **Table operations** (group by, join…) keep at most 5,000,000 result rows in memory; above that ParVu offers to write the result to a file.
 
 ## Things that are slow on big tables
 

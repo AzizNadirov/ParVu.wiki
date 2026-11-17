@@ -40,4 +40,4 @@
 
 ## The window
 
-**View → Query Editor** and **View → Applied Steps** hide or show those panels, to give the table more room.
+**View → Query Editor**, **View → Collapse SQL Query Panel** and **View → Applied Steps** hide, collapse or show those panels, to give the table more room. ParVu remembers them, along with the query panel's height and the AI assistant panel; they're also in **Settings → General → View**. New installs start with the query panel and Applied Steps collapsed.

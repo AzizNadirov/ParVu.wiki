@@ -38,13 +38,13 @@ Select a block, then:
 
 - `Ctrl+D` copies the **top** row of the selection down;
 - `Ctrl+R` copies the **left** column to the right;
-- **Data → Fill → Fill Up / Fill Left** copy the bottom row up or the right column left.
+- **Edit → Fill → Fill Up / Fill Left** copy the bottom row up or the right column left.
 
 These are also in the cell menu under **Fill**.
 
 ## Fill a series with a step
 
-**Data → Fill → Series…** fills the selection from its first cell with a step you choose:
+**Edit → Fill → Series…** fills the selection from its first cell with a step you choose:
 
 ![The Fill Series dialog](images/series-dialog.png)
 

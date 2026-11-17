@@ -4,11 +4,13 @@
 
 From top to bottom, the window has:
 
-1. **The query editor**: SQL or expressions (see [Querying with SQL and Expressions](Querying-with-SQL-and-Expressions)).
-2. **Applied Steps**: everything you did to the table, in order; **Undo** reverts the last one.
-3. **The formula bar** (*fx*): the selected cell's value, or the formula of a formula column (see [Formulas](Formulas)).
+1. **The query panel**: one line with the table's name and the quick buttons (Table Info, Filter, Group by, Chart, Formula, Join, Append). Click the arrow by its title to open the editor for SQL or expressions (see [Querying with SQL and Expressions](Querying-with-SQL-and-Expressions)).
+2. **Applied Steps**: everything you did to the table, in order; **Undo** reverts the last one. It starts collapsed; click it to open.
+3. **The formula bar** (*fx*), only while you write a formula (see [Formulas](Formulas)).
 4. **The table**.
 5. **Pages**, **tabs** and the **status bar**.
+
+ParVu remembers which panels you open or hide.
 
 ## Pages
 
@@ -17,7 +19,7 @@ The table shows one page at a time: 500 rows by default, which you can change in
 ## Columns
 
 - **Click a header** to sort by that column; click again to reverse. While you write a formula, a click inserts the column into the formula instead.
-- **Right-click a header** for everything you can do with the column: types, text and date functions, sort, filter, unique values, value counts, statistics, a chart, conditional formatting, rename, remove, and more. The menu shows only what fits the column's type.
+- **Right-click a header** for everything you can do with the column, in groups: sort and filter at the top, then **Column** (rename, duplicate, remove), **Type**, the type's own functions (**Text**, **Dates**, **JSON**…), **Transform**, **Clean**, **Analyze**, **New Table from This Column** and **Display** (freeze, formatting). The menu shows only what fits the column's type. See [Transforming Data](Transforming-Data).
 - **Drag the edge of a header** to resize the column; ParVu remembers the width.
 - **Freeze Columns up to Here** in the column menu keeps the columns up to that one in place while you scroll sideways; **View → Unfreeze Columns** releases them.
 - **Shift + mouse wheel** scrolls sideways.

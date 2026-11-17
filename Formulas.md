@@ -6,11 +6,14 @@ A **formula column** is computed from each row, like a column of formulas in Exc
 
 ## Write a formula
 
-- Type `=` in a cell, followed by the formula: the formula column is added right after that column. Or
-- click the ***fx*** button at the left of the formula bar. Or
-- right-click a header → **New Formula Column After This**.
+- **Column → New Formula Column…** (it goes after the selected column), or
+- right-click a header → **New Formula Column After This**, or
+- the **Formula** button next to the query panel, or
+- the **+** header after the last column (the new column goes at the end).
 
-The formula bar opens for editing:
+Typing `=` in a cell doesn't start a formula: it's an ordinary value, and the status bar says where formulas are.
+
+The formula bar opens above the table while you write, and closes when you apply or cancel:
 
 ![Writing a formula: the referenced columns are coloured](images/formula-bar.png)
 
@@ -32,7 +35,7 @@ The formula bar opens for editing:
 | `= [total] - PREV([total])` | **neighbouring rows**: `PREV([x])` is the value one row up, `NEXT([x], 2)` two rows down, in the file's order. Empty past the first or last row. |
 | `= [average] * 2` | a formula can use earlier formula columns |
 
-Totals and ranges work like Excel's: `SUM(B:B)` is a column total and `SUM(B2:D2)` adds across a row. In ParVu these are `SUM([b])` and `SUM([b:d])`.
+Totals and ranges work like Excel's: `SUM(B:B)` is a column total and `SUM(B2:D2)` adds across a row. In ParVu these are `SUM([b])` and `SUM([b:d])`. Most of Excel's functions work under their own names, including `XLOOKUP`, `COUNTIF`, `SUMIFS`, `IFERROR`, `TEXT` and `EOMONTH`: see [Excel Functions](Excel-Functions).
 
 ## Live, and fast on big files
 
@@ -42,7 +45,7 @@ Totals and ranges work like Excel's: `SUM(B:B)` is a column total and `SUM(B2:D2
 
 ## Change or remove a formula
 
-- Select a cell of a formula column: the bar shows its formula. Click the bar, or press Enter on the cell, to edit it.
+- Press Enter on (or double-click) a cell of a formula column to edit its formula in the bar.
 - Right-click the header → **Edit Formula** or **Remove Formula Column**.
 - Undo (`Ctrl+Z`) reverts adding, changing or removing a formula.
 - Cells of a formula column can't be typed into; change the formula instead.
