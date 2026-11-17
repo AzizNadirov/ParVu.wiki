@@ -24,7 +24,7 @@ The table shows one page at a time: 500 rows by default, which you can change in
 - **Freeze Columns up to Here** in the column menu keeps the columns up to that one in place while you scroll sideways; **View → Unfreeze Columns** releases them.
 - **Shift + mouse wheel** scrolls sideways.
 
-![The column menu of a date column](images/column-menu.png)
+![The column menu of a date column, with the Clean group open](images/column-menu.png)
 
 The icon in each header shows the column's type: `123` whole numbers, `.00` decimals, `abc` text, a calendar for dates, a clock for times, a switch for yes/no, `{}` for JSON, and *fx* for formula columns.
 

@@ -14,7 +14,7 @@ The most used ones also have buttons next to the query panel: **Table Info**, **
 
 Filtering, **Only rows where…** and **Set Value** all use the same condition rows: a column, an operator and a value. Choose whether rows must match **all** of them (AND) or **any** (OR).
 
-![The Filter Rows dialog](images/filter-dialog.png)
+![Filter Rows: a text condition suggesting the column's values, a number field, and a yes/no choice](images/filter-dialog.png)
 
 The conditions follow the column's type:
 
@@ -74,6 +74,8 @@ The functions with options open a small dialog with a preview of the result.
 
 **Set Value…** (Column → Clean) writes one value, or empty, into a column on the rows that match, like pandas `df.loc[condition, column] = value`:
 
+![Set Value: product becomes Notebook in rows where product = Laptop](images/set-value.png)
+
 > Set `status` to `old` in rows where `order_date` < 2024-01-01
 
 The value must fit the column: a number column refuses `many`. The one-click functions (Upper case, Year…) change every row; to limit one, use its dialog or Set Value.
@@ -94,6 +96,8 @@ The value must fit the column: a number column refuses `many`. The one-click fun
 ![The Group By dialog](images/group-by-dialog.png)
 
 These make a different table, so the result opens in a **new tab**, named after what happened: `orders_by_region`, `orders_pivot`, `orders_join_customers`… The tab you ran it on keeps its data, steps and edits.
+
+![A Group By result in its own tab, with the "from orders" chip and the unsaved dot](images/result-tab.png)
 
 - **The result is a table of its own.** Edit its cells, add formula columns, run any operation on it.
 - **Where it came from:** a chip by the table name, `from orders · Group By region`. Click it to go to the source tab; **↻** computes the result again from the source's current data (it asks first if you edited the result).
