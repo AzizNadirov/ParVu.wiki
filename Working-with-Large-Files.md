@@ -32,7 +32,7 @@ On a big file these run **beside the table, not in front of it**:
 
 ![Unique values of a column](images/unique-values.png)
 
-**Show Unique Values** reads the column piece by piece. The list fills in as values are found, and you can tick and apply them before the reading ends. A column with very many different values stops after the first 10,000 found, with a note. Search for a value, or use [Filter Rows](Transforming-Data#filter-rows) for an exact condition.
+**Show Unique Values** reads the column piece by piece. The list fills in as values are found, and you can tick and apply them before the reading ends. A column with very many different values stops after the first 10,000 found, with a note. Search for a value, or use [Filter Rows](Transforming-Data#rows-menu) for an exact condition.
 
 ## Memory
 

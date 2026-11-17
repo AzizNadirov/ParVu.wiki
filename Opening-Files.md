@@ -33,7 +33,7 @@ A workbook opens on its **first visible sheet**. Next to the table name, above t
 Each sheet has its own menu:
 
 - **Show in This Tab**: the tab switches to that sheet and starts afresh. If the tab has steps, edits or formulas, ParVu offers to open the sheet in a new tab instead.
-- **Open in New Tab**: the sheet becomes its own table, named after the file and the sheet (`book_q2_2024`), so you can compare or [join](Transforming-Data#combine-and-calculate-operations-menu) sheets.
+- **Open in New Tab**: the sheet becomes its own table, named after the file and the sheet (`book_q2_2024`), so you can compare or [join](Transforming-Data#table-menu-results-in-a-new-tab) sheets.
 - **Rename…**, **Hide** / **Unhide**, **Duplicate**, **Move Left** / **Move Right**, **Delete**.
 
 **Open All Sheets as Tabs** opens the rest at once.
