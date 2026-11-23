@@ -2,7 +2,7 @@
 
 **ParVu** is a desktop app for looking at, querying and editing data files: **Parquet**, **CSV**, **JSON** and **Excel**. It runs on Linux and Windows, opens files of many gigabytes without loading them into memory, and lets you work the way you prefer: with SQL, with menus and dialogs, with spreadsheet-style formulas, or by asking an AI.
 
-![ParVu with an orders table open](images/main-window.png)
+![ParVu with a sales table open](images/main-window.png)
 
 ## What you can do
 

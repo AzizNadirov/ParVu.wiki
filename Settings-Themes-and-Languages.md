@@ -28,8 +28,8 @@
 
 **View → Theme…** lists the themes with a live preview:
 
-- **Material Light** (default) and **Material Dark**;
-- **ParVu Light**, **ParVu Black** and **Excel**;
+- **Excel Material** (default), **Material Light** and **Material Dark**;
+- **ParVu Light**, **ParVu Black** and **Jupyter**;
 - your own themes: **Import…** a theme file, or **Export…** one to start from. [THEMES.md](https://github.com/AzizNadirov/ParVu/blob/main/docs/THEMES.md) describes the format.
 
 ![ParVu with the Material Dark theme](images/dark-theme.png)

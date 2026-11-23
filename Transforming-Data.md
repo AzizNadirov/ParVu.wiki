@@ -97,7 +97,7 @@ The value must fit the column: a number column refuses `many`. The one-click fun
 
 These make a different table, so the result opens in a **new tab**, named after what happened: `orders_by_region`, `orders_pivot`, `orders_join_customers`… The tab you ran it on keeps its data, steps and edits.
 
-![A Group By result in its own tab, with the "from orders" chip and the unsaved dot](images/result-tab.png)
+![A Group By result in its own tab, with the "from sales" chip and the unsaved dot](images/result-tab.png)
 
 - **The result is a table of its own.** Edit its cells, add formula columns, run any operation on it.
 - **Where it came from:** a chip by the table name, `from orders · Group By region`. Click it to go to the source tab; **↻** computes the result again from the source's current data (it asks first if you edited the result).

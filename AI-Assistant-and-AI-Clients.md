@@ -13,6 +13,8 @@ Both follow the same rules. The AI can **read** your open tables freely: their c
    - **Anthropic (Claude)**: suggests `claude-opus-5-5`, `claude-sonnet-5-5` (cheaper) and `claude-haiku-5-5` (cheapest).
    - **OpenAI, Gemini, OpenRouter, Groq**: enter a model id your account offers.
    - **Ollama or LM Studio**: start the local server and enter a model you've downloaded. No key is needed and nothing leaves your computer. Small local models may not handle tools well.
+
+   ![AI providers: a Gemini provider whose key is read from an environment variable](images/ai-providers.png)
 2. **AI → AI assistant** (`Ctrl+Shift+A`) opens the panel next to the table.
 3. Ask, for example:
    - "Which region sold the most last quarter?"
@@ -20,7 +22,24 @@ Both follow the same rules. The AI can **read** your open tables freely: their c
    - "Group by month and sum revenue."
    - "Add a column with each order's share of total revenue." This becomes a live [formula column](Formulas).
 
+![The assistant answering a question about a sales table, with the queries it ran](images/ai-assistant.png)
+
 `Enter` sends, `Shift+Enter` starts a new line, **Stop** cancels. Each tab has its own conversation; ↺ starts a new one. The panel shows the tokens used and, for Claude models, an estimate of the cost.
+
+### Queries and SQL in answers
+
+Each query the assistant runs is listed above its answer. Click one to see its SQL and result, with buttons to **Copy SQL**, **Open in new tab**, **Edit in SQL editor** and **Copy result**. SQL code blocks in an answer have **Copy SQL**, **Open in new tab** and **Edit in SQL editor**.
+
+<table>
+  <tr>
+    <td><img src="images/ai-query-step.png" alt="An expanded query step: the SQL, its result and the action buttons" width="360"/></td>
+    <td><img src="images/ai-sql-answer.png" alt="An answer with an SQL code block and its buttons" width="360"/></td>
+  </tr>
+</table>
+
+**Open in new tab** opens the result as a tab of its own, `ai_result`, made from the table the assistant queried:
+
+![The ai_result tab opened from a query step](images/ai-result-tab.png)
 
 **What is sent to the provider:** your question, the active table's name, columns and first three rows, the names of the other open tabs, and the results of the queries the assistant runs. Whole files are never sent. API keys are kept in your system's keychain.
 
@@ -35,6 +54,10 @@ Both follow the same rules. The AI can **read** your open tables freely: their c
    ```
    For Claude Desktop, paste the snippet into `claude_desktop_config.json` (**Settings → Developer → Edit Config**) and restart it.
 3. Keep ParVu open and ask the client about "my sales tab". With several windows open, the client works with the one you used last.
+
+When the client wants to change a table, ParVu shows a card with the change, the client's reason, the row counts and a preview:
+
+![An approval card: Claude Code wants to filter the sales table](images/ai-approval-card.png)
 
 The client doesn't start ParVu when it starts; ParVu opens the first time the client uses one of its tools.
 
