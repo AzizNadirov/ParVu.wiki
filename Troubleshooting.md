@@ -8,6 +8,15 @@ Start it from a terminal to see the error. On some graphics drivers this helps:
 WEBKIT_DISABLE_DMABUF_RENDERER=1 parvu
 ```
 
+With the snap, run `snap run parvu` from a terminal to see the error.
+
+## The snap can't open a file, or forgets AI keys
+
+The snap runs in a sandbox (see [Installation → Snap Store](Installation#snap-store)):
+
+- Files outside your home folder, or in hidden folders: for disks under `/media` and `/mnt`, run `sudo snap connect parvu:removable-media`. For other places, copy the file into your home folder, or install ParVu from the [APT repository](Installation#apt-repository-recommended) instead.
+- AI keys not kept between restarts: run `sudo snap connect parvu:password-manager-service`.
+
 ## "Windows protected your PC"
 
 The installer isn't code-signed yet. Click **More info → Run anyway**.

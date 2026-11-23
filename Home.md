@@ -32,4 +32,4 @@ The [expression language reference](https://github.com/AzizNadirov/ParVu/blob/ma
 ## Getting help
 
 - Something doesn't work? See [Troubleshooting](Troubleshooting), then [open an issue](https://github.com/AzizNadirov/ParVu/issues).
-- New versions are on the [Releases page](https://github.com/AzizNadirov/ParVu/releases).
+- New versions are on the [Releases page](https://github.com/AzizNadirov/ParVu/releases); see [Installation → Upgrading](Installation#upgrading) for how each install method updates.
